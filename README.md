@@ -107,6 +107,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 •	How would you extend the 2:1 MUX design to a 4:1 MUX using two 2:1 MUXes?
 
 ## Result
+<img width="1277" height="657" alt="Screenshot 2026-12-07 151810" src="https://github.com/user-attachments/assets/d4cdcc0f-b6c2-4137-ad65-28e946a2d974" />
 
 Thus, the 2:1 Multiplexer and 1:2 Demultiplexer were designed, implemented using Verilog HDL, successfully simulated using Synopsys VCS, and verified using Synopsys DVE.
 
